@@ -1,0 +1,1 @@
+Nothing should be ignored based on the provided file changes. The changes only include source files (preload.html) and a modified source file (index.html), which should not be added to .gitignore.

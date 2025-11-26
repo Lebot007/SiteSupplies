@@ -11,6 +11,10 @@
     <meta property="og:image" content="favicon.svg">
     <meta property="og:type" content="website">
     <title>Supplies - Locação de Impressoras Samsung</title>
+    <!-- Preload critical resources -->
+    <link rel="preload" href="boll.gif" as="image" type="image/gif">
+    <link rel="preload" href="dist/styles.css" as="style">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style">
     <!-- Tailwind compilado localmente -->
     <link href="dist/styles.css" rel="stylesheet">
     <!-- CDN backup (comentado): <script src="https://cdn.tailwindcss.com"></script> -->
@@ -432,7 +436,7 @@
                 
                 <!-- Mobile menu button -->
                 <div class="md:hidden">
-                    <button id="mobile-menu-button" class="mobile-contrast focus:outline-none" aria-controls="mobile-menu" aria-expanded="false">
+                    <button id="mobile-menu-button" class="mobile-contrast focus:outline-none" aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menu">
                         <i class="fas fa-bars text-2xl"></i>
                     </button>
                 </div>
@@ -461,12 +465,12 @@
     <!-- Hero Section -->
     <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
         <!-- Hero background image (behind particles and content) -->
-        <img src="boll.gif" alt="Background" aria-hidden="true" class="hero-bg-image" loading="lazy">
+        <img src="boll.gif" alt="Background" aria-hidden="true" class="hero-bg-image" width="1920" height="1080" loading="eager">
         <canvas id="hero-canvas" aria-hidden="true"></canvas>
     <div class="container mx-auto px-4 z-10 relative">
         <!-- caixa preta removida: manter padding e alinhamento, legibilidade via text-shadow -->
                 <div class="max-w-3xl mx-auto text-center p-8" style="box-sizing: border-box; width:100%;">
-                <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 hero-title">Especialistas em Impressoras <span class="text-gray-300">Samsung</span></h1>
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 hero-title" aria-label="Especialistas em Impressoras Samsung">Especialistas em Impressoras <span class="text-gray-300">Samsung</span></h1>
                 <p class="text-xl text-gray-300 mb-8 hero-sub">Locação e suporte para os modelos M4020 e M4070. Venda de toners originais e compatíveis.</p>
                 <div class="flex flex-wrap justify-center gap-4">
                     <a href="https://wa.me/553196456583?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20planos%20de%20loca%C3%A7%C3%A3o%20de%20impressoras." target="_blank" rel="noopener noreferrer" class="hero-cta text-white font-bold py-3 px-6 rounded-full transition transform hover:scale-105" aria-label="Abrir WhatsApp">
@@ -496,7 +500,7 @@
                 <!-- Service 1 -->
                 <div class="service-card bg-gray-50 soften-card rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
                     <div class="relative h-48 overflow-hidden">
-                    <img src="m4020.jpg" loading="lazy"
+                    <img src="m4020.jpg" loading="lazy" width="800" height="600"
                         alt="Impressora Samsung M4020" class="w-full h-full object-cover">
                         <div class="overlay" role="dialog" aria-hidden="true">
                                     <a href="https://wa.me/553196456583?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20loca%C3%A7%C3%A3o%20da%20Samsung%20M4020." target="_blank" rel="noopener noreferrer" class="bg-black hover:bg-gray-900 text-white font-bold py-2 px-6 rounded-full inline-block transition">
@@ -521,7 +525,7 @@
                 <!-- Service 2 -->
                 <div class="service-card bg-gray-50 soften-card rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
                     <div class="relative h-48 overflow-hidden">
-                    <img src="m4070.jpg" loading="lazy"
+                    <img src="m4070.jpg" loading="lazy" width="800" height="600"
                         alt="Impressora Samsung M4070" class="w-full h-full object-cover">
                         <div class="overlay" role="dialog" aria-hidden="true">
                             <a href="https://wa.me/553196456583?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20loca%C3%A7%C3%A3o%20da%20Samsung%20M4070." target="_blank" rel="noopener noreferrer" class="bg-black hover:bg-gray-900 text-white font-bold py-2 px-6 rounded-full inline-block transition">
@@ -546,7 +550,7 @@
                 <!-- Service 3 -->
                 <div class="service-card bg-gray-50 soften-card rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
                     <div class="relative h-48 overflow-hidden">
-                        <img src="manutencao.jpg" loading="lazy"
+                        <img src="manutencao.jpg" loading="lazy" width="800" height="600"
                              alt="Locação com Suporte Técnico" class="w-full h-full object-cover">
                         <div class="overlay" role="dialog" aria-hidden="true">
                             <a href="https://wa.me/553196456583?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20planos%20de%20loca%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="bg-black hover:bg-gray-900 text-white font-bold py-2 px-6 rounded-full inline-block transition">
